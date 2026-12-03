@@ -15,3 +15,4 @@
 SELECT customer.id
 FROM campaign
 WHERE campaign.advertising_channel_type = "PERFORMANCE_MAX"
+  AND customer.id = 3435963180

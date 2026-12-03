@@ -1,3 +1,5 @@
 work_retail/
 node_modules
 ads-api-fetcher
+google-ads.yaml
+*google-ads*.yaml
